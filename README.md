@@ -79,7 +79,7 @@ Tatyasaheb Kore Institute of Engineering and Technology
 
 ## 📫 Connect With Me
 
-* LinkedIn: [Suraj Kadam](https://www.linkedin.com/in/suraj-kadam-781a38352/)
+* LinkedIn: [Suraj Kadam](https://www.linkedin.com/in/suraj-kadam-java)
 * GitHub: [Suraj-2929](https://github.com/Suraj-2929)
 
 ---
