@@ -48,7 +48,7 @@ I have a strong foundation in Core Java, Object-Oriented Programming, Data Struc
 - Implemented synchronous order-to-product stock verification using OpenFeign protected by Resilience4j Circuit Breakers with automatic fallback handling.
 - Engineered an asynchronous Kafka event pipeline (`order-events`) and an agentic AI Customer Support assistant using Spring AI `@Tool` function calling to query live order statuses and catalog stock.
 
-#### 2. Travel Planner Web Application
+#### 2. [Travel Planner Web Application](https://github.com/Suraj-2929/travel-planner-web-app)
 *Java, JSP, Servlets, JDBC, MySQL, HTML, CSS, Apache Tomcat*
 - Implemented user registration and login functionality.
 - Developed CRUD operations for creating and managing travel plans.
